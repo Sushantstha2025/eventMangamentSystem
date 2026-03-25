@@ -1,0 +1,91 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container */
+div {
+    background: #ffffff;
+    padding: 35px 40px;
+    border-radius: 12px;
+    width: 320px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* Form layout */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Inputs */
+form input {
+    margin-bottom: 15px;
+    padding: 11px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+/* Placeholder */
+form input::placeholder {
+    color: #aaa;
+}
+
+/* Focus effect */
+form input:focus {
+    border-color: #667eea;
+    outline: none;
+    box-shadow: 0 0 6px rgba(102, 126, 234, 0.5);
+}
+
+/* Button */
+form input[type="submit"] {
+    background: #667eea;
+    color: #fff;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover */
+form input[type="submit"]:hover {
+    background: #5a67d8;
+}
+
+.switch {
+    text-align: center;
+    font-size: 13px;
+    color: #555;
+}
+
+.switch a {
+    color: #667eea;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.switch a:hover {
+    text-decoration: underline;
+}
